@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique — Artisanat togolais | Association Koudjow</title>
+  <meta name="description" content="Achetez des pagnes, bassins et vêtements teints à la main au Togo. Boutique solidaire de l'Association Koudjow — chaque achat soutient les femmes artisanes.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://associationkoudjow.org/boutique/">
+  <meta property="og:title" content="Boutique artisanale — Association Koudjow">
+  <meta property="og:description" content="Pagnes, bassins et vêtements artisanaux fabriqués au Togo.">
+  <meta property="og:url" content="https://associationkoudjow.org/boutique/">
+  <meta property="og:image" content="https://associationkoudjow.org/wp-content/uploads/2024/07/Pagne-Teinte-Multi-couleur-Fabrique-au-Togo-Orange-600x600.jpg">
+  <link rel="icon" href="https://associationkoudjow.org/wp-content/uploads/2023/12/Logo_Association_Koudjow-100x100.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json" id="products-schema"></script>
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="https://associationkoudjow.org/wp-content/uploads/2023/12/Logo_Association_Koudjow-80x96.png" alt="Logo Association Koudjow" width="48" height="58"><span>Association Koudjow</span></a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html" aria-current="page">Boutique</a></li>
+          <li><a href="nous-faisons.html">Nous faisons</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="donation.html" class="btn btn-primary btn-sm">Faire un don</a>
+        <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true"></div>
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Navigation mobile" aria-hidden="true">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="boutique.html" aria-current="page">Boutique</a></li>
+      <li><a href="nous-faisons.html">Nous faisons</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="apropos.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="donation.html">Faire un don</a></li>
+    </ul>
+  </nav>
+
+  <main id="contenu">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> <span>›</span> <span>Boutique</span></nav>
+        <h1>Boutique solidaire</h1>
+        <p>Artisanat togolais teint et tissé à la main — chaque achat finance nos actions humanitaires.</p>
+      </div>
+    </header>
+
+    <section>
+      <div class="container">
+        <div class="products-toolbar" role="group" aria-label="Filtrer les produits">
+          <button class="filter-btn active" data-filter="all" type="button">Tous</button>
+          <button class="filter-btn" data-filter="pagne" type="button">Pagnes</button>
+          <button class="filter-btn" data-filter="bassin" type="button">Bassins</button>
+          <button class="filter-btn" data-filter="vetements" type="button">Vêtements</button>
+          <button class="filter-btn" data-filter="artisanat" type="button">Artisanat</button>
+        </div>
+        <div class="products-grid" id="products-grid" role="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><img src="https://associationkoudjow.org/wp-content/uploads/2023/12/Logo_Association_Koudjow-80x96.png" alt="" width="40" height="48" loading="lazy"><span>Association Koudjow</span></a><p>Boutique solidaire au profit des femmes artisanes.</p></div>
+        <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Commande</h4><ul><li><a href="tel:+22890853180">+228 90 85 31 80</a></li><li><a href="https://wa.me/22890853180" rel="noopener">WhatsApp</a></li></ul></div>
+        <div class="footer-col"><h4>Email</h4><ul><li><a href="mailto:afiblande120@yahoo.fr">afiblande120@yahoo.fr</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Association Koudjow</p></div>
+    </div>
+  </footer>
+  <button class="scroll-top" aria-label="Retour en haut">↑</button>
+  <script src="js/products.js"></script>
+  <script>
+    const grid = document.getElementById("products-grid");
+    const schemaEl = document.getElementById("products-schema");
+    const items = [];
+
+    PRODUCTS.forEach((p) => {
+      const priceFmt = new Intl.NumberFormat("fr-FR").format(p.price) + " CFA";
+      const article = document.createElement("article");
+      article.className = "product-card";
+      article.dataset.category = p.category;
+      article.setAttribute("role", "listitem");
+      article.innerHTML = `
+        <div class="product-image">
+          <img src="${p.image}" alt="${p.alt}" width="400" height="400" loading="lazy">
+        </div>
+        <div class="product-info">
+          <h3>${p.name}</h3>
+          <p class="product-price">${priceFmt}</p>
+          <div class="product-actions">
+            <a href="#" class="btn btn-whatsapp btn-sm" data-whatsapp="${p.name}" data-price="${priceFmt}">Commander via WhatsApp</a>
+          </div>
+        </div>`;
+      grid.appendChild(article);
+
+      items.push({
+        "@type": "Product",
+        "name": p.name,
+        "image": p.image,
+        "description": p.alt,
+        "offers": {
+          "@type": "Offer",
+          "price": p.price,
+          "priceCurrency": "XOF",
+          "availability": "https://schema.org/InStock",
+          "seller": { "@type": "NGO", "name": "Association Koudjow" }
+        }
+      });
+    });
+
+    schemaEl.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Boutique Association Koudjow",
+      "itemListElement": items.map((item, i) => ({
+        "@type": "ListItem",
+        "position": i + 1,
+        "item": item
+      }))
+    });
+  </script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
